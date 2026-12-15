@@ -1,5 +1,7 @@
 # Bandage - E-commerce projesi
 
+GitHub kaynak deposu: https://github.com/yusuf-mete/my-first-ecommerce-website
+
 T01 ve T02 için ilk kaynak kodu teslimi. Ana sayfa Figma'daki `ecommerce-desktop-1` ve `ecommerce-mobile-1` tasarımlarını esas alır. Diğer sayfalar ilgili görev numarasını gösteren yer tutuculardır.
 
 ## Mac'te çalıştır
@@ -45,13 +47,13 @@ Node.js 22.12 veya üzeri gerekir. Bu teslim Node.js 24 üzerinde hazırlanmış
 - Slider'ların ilk slaytları Figma'yı esas alır. İkinci slaytlardaki kısa metinler gezinmenin çalışmasını göstermek için eklenmiş demo içeriğidir; ayrı Figma ekranı oldukları iddia edilmez.
 - Menüdeki sepet ve favori sayacı boş başlangıç durumunda **0** gösterir. Figma'daki sabit 1 sayıları gerçek kullanıcı verisi değildir.
 - Safari ve görsel eşleşme kontrolü kullanıcının talebiyle bekletildi. Piksel düzeyinde eşleşme doğrulanmış değildir.
-- GitHub deposu henüz oluşturulmadı. Bu teslim hiçbir mevcut depoyu değiştirmez.
+- Kaynak kodu GitHub deposuna aktarılmıştır. 13 Aralık tarihli PDF raporları ilk teslimin tarihsel kaydıdır; güncel durum için `docs/TESLIM-DURUMU.md` dosyasını kullan.
 - GitHub Projects durumları değiştirilmedi. Mevcut GitHub bağlantısında Projects kartı güncelleme yeteneği yok.
 - Canlı yayın yapılmadı. Netlify ve Vercel yapılandırmaları hazırdır; T01'in yayın koşulu bekler.
 
 ## Yayına hazırlık
 
-Kaynakları yeni bir GitHub deposuna yükledikten sonra Vercel veya Netlify'da depoyu içe aktar. Derleme komutu `npm run build`, çıktı klasörü `dist`. SPA adreslerinin yenilemede açılması için gerekli yönlendirmeler depoda bulunur. Yayın adresi açılıp kontrol edilmeden T01 Done değildir.
+Vercel veya Netlify'da bu GitHub deposunu içe aktar. Derleme komutu `npm run build`, çıktı klasörü `dist`. SPA adreslerinin yenilemede açılması için gerekli yönlendirmeler depoda bulunur. Yayın adresi açılıp kontrol edilmeden T01 Done değildir.
 
 ## Tasarım kaynağı
 
@@ -60,3 +62,7 @@ Kaynakları yeni bir GitHub deposuna yükledikten sonra Vercel veya Netlify'da d
 - Kanban: https://github.com/users/yusuf-mete/projects/1
 
 Görseller indirildi; uygulamada süresi dolan Figma bağlantısı kullanılmaz. Orijinal kitin görsel/şablon lisansı geçerlidir.
+
+## GitHub üzerinden devam etme
+
+GitHub Desktop > File > Clone Repository > URL alanında `https://github.com/yusuf-mete/my-first-ecommerce-website.git` adresini kullan. Klonlanan klasörü VS Code'da aç; `npm ci` ile paketleri kur ve `npm run dev` ile çalıştır. Yeni görevler ayrı commit'lerle bu depoda sürdürülecek.
