@@ -1,0 +1,1 @@
+export default function App() { return <main className="min-h-screen bg-white p-10 font-sans text-ink"><h1 className="text-3xl font-bold">Bandage</h1><p className="mt-4">T01 - React + Vite proje kurulumu hazır.</p></main>; }
