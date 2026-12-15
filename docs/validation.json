@@ -1,0 +1,392 @@
+{
+  "date": "2026-12-13",
+  "stage": "T01-T02",
+  "unitAndSsrTests": {
+    "passed": 7,
+    "failed": 0,
+    "files": 2
+  },
+  "productionBuild": "passed",
+  "httpRoutes": [
+    {
+      "path": "/",
+      "status": 200,
+      "spaEntry": true
+    },
+    {
+      "path": "/shop",
+      "status": 200,
+      "spaEntry": true
+    },
+    {
+      "path": "/contact",
+      "status": 200,
+      "spaEntry": true
+    },
+    {
+      "path": "/shop/design/featured/0/graphic-design/design-1",
+      "status": 200,
+      "spaEntry": true
+    }
+  ],
+  "httpAssets": [
+    {
+      "file": "02658b52a89ed4ed.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 14390
+    },
+    {
+      "file": "05beb96614ac0c8e.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 51438
+    },
+    {
+      "file": "0684057d0396ee94.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 8571
+    },
+    {
+      "file": "0834fd06ac5c1b9b.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 1328
+    },
+    {
+      "file": "09e13ef8989e221b.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 718
+    },
+    {
+      "file": "10036040c0527427.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 870
+    },
+    {
+      "file": "123a83334515d2a3.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 1316
+    },
+    {
+      "file": "145c41119170af47.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 32708
+    },
+    {
+      "file": "193ec25659561241.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 1328
+    },
+    {
+      "file": "19cbc0a90f780831.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 1282
+    },
+    {
+      "file": "1b36010f05dd9d97.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 3985
+    },
+    {
+      "file": "1dfbf7c5db1ae445.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 39121
+    },
+    {
+      "file": "2228f2a416221cb2.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 385
+    },
+    {
+      "file": "31f84b5df26d065f.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 236
+    },
+    {
+      "file": "358f592cfc24c0df.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 12605
+    },
+    {
+      "file": "3ea6f3a086ba600d.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 9894
+    },
+    {
+      "file": "3ee537b269655f3e.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 2414316
+    },
+    {
+      "file": "40323508caab0e76.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 1270
+    },
+    {
+      "file": "424194cea32a5a41.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 50826
+    },
+    {
+      "file": "456490239dda0300.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 4073
+    },
+    {
+      "file": "4b02c16f333ba371.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 11151
+    },
+    {
+      "file": "4b5549ab471626ca.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 17510
+    },
+    {
+      "file": "4e4876c95ae84d12.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 1179
+    },
+    {
+      "file": "514432682edb7c13.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 33367
+    },
+    {
+      "file": "52a6391d8f91e570.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 62642
+    },
+    {
+      "file": "52d6e48781a4a81a.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 474
+    },
+    {
+      "file": "60a8e982b7f0dda8.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 953557
+    },
+    {
+      "file": "6157ef3d9466786a.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 44918
+    },
+    {
+      "file": "6aabe5e2701e58cc.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 42214
+    },
+    {
+      "file": "70cb8f143b16a320.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 11101
+    },
+    {
+      "file": "7514abe8bb869fbe.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 2188
+    },
+    {
+      "file": "787137c544bbc7f8.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 7617
+    },
+    {
+      "file": "82ee95b0eebbb844.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 1524
+    },
+    {
+      "file": "8d2be621314ffe5f.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 10548
+    },
+    {
+      "file": "8fc75f2d07f3b074.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 6352
+    },
+    {
+      "file": "93eec129828efdda.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 1328
+    },
+    {
+      "file": "97a6f249f8213460.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 13525
+    },
+    {
+      "file": "9af848f66fcd4754.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 10860
+    },
+    {
+      "file": "9e474510d2572b26.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 1738
+    },
+    {
+      "file": "9fd9786cad42baeb.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 1426
+    },
+    {
+      "file": "a240bab31834d4af.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 1326
+    },
+    {
+      "file": "a656db982a620c57.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 83590
+    },
+    {
+      "file": "a7d857ece5e84794.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 18997
+    },
+    {
+      "file": "b1667de6bfcdbb83.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 777
+    },
+    {
+      "file": "bc861386bfb5e7d8.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 2396
+    },
+    {
+      "file": "bd74807a41c52fdb.png",
+      "status": 200,
+      "type": "image/png",
+      "bytes": 632611
+    },
+    {
+      "file": "c14a75812bc94db4.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 16429
+    },
+    {
+      "file": "cb36c15bbaff2151.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 16737
+    },
+    {
+      "file": "d14687cef1046566.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 709
+    },
+    {
+      "file": "d2e32c73918956f9.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 297
+    },
+    {
+      "file": "db34c64cae53e26e.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 1046
+    },
+    {
+      "file": "dc58e3b19bbe040e.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 8597
+    },
+    {
+      "file": "e5acfce9be48f163.jpg",
+      "status": 200,
+      "type": "image/jpeg",
+      "bytes": 23856
+    },
+    {
+      "file": "eda391a546410df4.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 1719
+    },
+    {
+      "file": "f45b85d21f9b6f0b.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 1473
+    },
+    {
+      "file": "f5e30537eaf2d068.svg",
+      "status": 200,
+      "type": "image/svg+xml",
+      "bytes": 1465
+    }
+  ],
+  "dependencies": {
+    "@fontsource/montserrat": "5.3.1",
+    "axios": "1.22.0",
+    "embla-carousel-react": "8.6.0",
+    "lucide-react": "0.468.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-hook-form": "7.93.0",
+    "react-redux": "9.3.1",
+    "react-router-dom": "5.3.4",
+    "react-toastify": "11.2.0",
+    "redux": "5.0.1",
+    "redux-logger": "3.0.6",
+    "redux-thunk": "3.1.0"
+  },
+  "productionAudit": {
+    "knownVulnerabilities": 0
+  },
+  "browserVerification": "pending per user instruction",
+  "githubRepository": "not created",
+  "githubProjectStatus": "not modified",
+  "deployment": "not performed"
+}

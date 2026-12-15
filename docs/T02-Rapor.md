@@ -33,7 +33,7 @@ Bu teslim T02 ana sayfa aşamasıdır. Giriş, kayıt, mağaza, ürün detayı v
 
 ## Doğrulama
 
-7 otomatik kontrol ve üretim derlemesi başarılı. Ortak yerleşim tekilliği, rota erişimi, yerel varlıkların varlığı/biçimleri ve tasarım verilerinin bütünlüğü kontrol edildi. Bu testler JavaScript'i gerçek Safari'de çalıştırmaz; ekran görüntüsü veya görsel eşleşme kanıtı oluşturmaz.
+7 otomatik kontrol ve üretim derlemesi başarılı. Yerel üretim sunucusunda 4 rota ve 56 görsel dosyası HTTP üzerinden kontrol edildi. Ortak yerleşim tekilliği, rota erişimi, yerel varlıkların varlığı/biçimleri ve tasarım verilerinin bütünlüğü kontrol edildi. Bu testler JavaScript'i gerçek Safari'de çalıştırmaz; ekran görüntüsü veya görsel eşleşme kanıtı oluşturmaz.
 
 ## Tamamlanmamış kabul koşulları
 

@@ -26,7 +26,7 @@ Figma'daki görünümü çalıştırılabilir, geliştirilebilir bir React uygul
 ## Doğrulama
 
 - 7 otomatik kontrol geçti; 3'ü doğrudan başlangıç altyapısını, 4'ü T02 yapısını kontrol eder.
-- npm run build başarılı.
+- npm run build başarılı. Yerel üretim sunucusunda 4 rota ve 56 görsel dosyası HTTP 200 ile yanıt verdi. Bu, tarayıcı görünüm testi değildir.
 - npm audit --omit=dev: bilinen üretim bağımlılığı açığı raporlanmadı. Bu kontrol tam güvenlik incelemesi değildir.
 - Safari açılmadı. Kullanıcı tarayıcı doğrulamasını açıkça bekletti.
 
