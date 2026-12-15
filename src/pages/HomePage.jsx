@@ -51,7 +51,7 @@ export default function HomePage() {
       <Carousel label="New collection">
         {heroSlides.map((slide, index) => (
           <div key={slide.id} className="relative flex h-[753px] flex-col justify-start overflow-hidden bg-[#00b4d4] md:h-[716px]">
-            <img src={slide.image} alt="Model in a blue top and white skirt holding a patterned bag" loading={index ? 'lazy' : 'eager'} fetchPriority={index ? 'low' : 'high'}
+            <img src={slide.image} alt="Model in a blue top and white skirt holding a patterned bag" loading={index ? 'lazy' : 'eager'} fetchpriority={index ? 'low' : 'high'}
               className="absolute inset-0 h-full w-full object-cover" />
             <div className="relative mx-auto flex w-full max-w-content flex-col items-center gap-[35px] px-6 pt-[208px] text-center text-white md:items-start md:px-0 md:text-left">
               <p className="text-base font-bold leading-6 tracking-[0.1px]">{slide.season}</p>

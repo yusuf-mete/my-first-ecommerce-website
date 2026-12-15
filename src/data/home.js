@@ -33,15 +33,3 @@ export const featuredPosts = [d.imgFixedHeight8, d.imgFixedHeight9, d.imgFixedHe
   date: '22 April 2021', comments: 10,
   alt: ['Colourful houses along a sunny street', 'A pink convertible on a city street', 'A stack of colourful umbrellas'][index],
 }));
-
-export const routeTasks = [
-  { path: '/shop/:gender/:categoryName/:categoryId/:productNameSlug/:productId', title: 'Product details', task: 'T04 / T16' },
-  { path: '/shop', title: 'Shop', task: 'T03' },
-  { path: '/contact', title: 'Contact', task: 'T05' },
-  { path: '/team', title: 'Team', task: 'T06' },
-  { path: '/about', title: 'About us', task: 'T07' },
-  { path: '/signup', title: 'Create an account', task: 'T08' },
-  { path: '/login', title: 'Login', task: 'T10' },
-  { path: '/cart', title: 'Shopping cart', task: 'T18' },
-  { path: '/orders', title: 'Previous orders', task: 'T23' },
-];

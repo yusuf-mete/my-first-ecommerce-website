@@ -1,8 +1,6 @@
-import { Route, Switch, useLocation } from 'react-router-dom';
+import { Link, Route, Switch, useLocation } from 'react-router-dom';
 import { useEffect } from 'react';
 import HomePage from '../pages/HomePage.jsx';
-import TaskPendingPage from '../pages/TaskPendingPage.jsx';
-import { routeTasks } from '../data/home.js';
 
 export default function PageContent() {
   const { pathname } = useLocation();
@@ -10,11 +8,13 @@ export default function PageContent() {
   return <main id="main-content" tabIndex={-1}>
     <Switch>
       <Route exact path="/" component={HomePage} />
-      {routeTasks.map(route => <Route key={route.path} path={route.path} render={() => <TaskPendingPage title={route.title} task={route.task} />} />)}
-      <Route path="/blog" render={() => <TaskPendingPage title="Blog" task="T02 / theme navigation" />} />
-      <Route path="/pricing" render={() => <TaskPendingPage title="Pricing" task="Theme navigation" />} />
-      <Route path="/favorites" render={() => <TaskPendingPage title="Favourites" task="Theme navigation" />} />
-      <Route render={() => <TaskPendingPage title="Page not found" />} />
+      <Route>
+        <section className="mx-auto flex min-h-[440px] max-w-content flex-col items-start justify-center gap-5 px-6 py-20">
+          <h1 className="text-4xl font-bold">Coming soon</h1>
+          <p className="text-muted">This page is not available yet.</p>
+          <Link to="/" className="rounded bg-primary px-5 py-3 text-sm font-bold text-white">Back to home</Link>
+        </section>
+      </Route>
     </Switch>
   </main>;
 }

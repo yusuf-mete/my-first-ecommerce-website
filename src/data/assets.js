@@ -1,5 +1,4 @@
 export const desktopAssets = {
-  "imgBackground": "/assets/figma/424194cea32a5a41.jpg",
   "imgCarouselItem": "/assets/figma/a656db982a620c57.jpg",
   "imgMediaBgCover": "/assets/figma/1dfbf7c5db1ae445.jpg",
   "imgFilter": "/assets/figma/02658b52a89ed4ed.jpg",
@@ -36,7 +35,6 @@ export const desktopAssets = {
   "imgChevronRight": "/assets/figma/123a83334515d2a3.svg",
   "imgChevronLeft": "/assets/figma/93eec129828efdda.svg",
   "imgProductColors": "/assets/figma/52d6e48781a4a81a.svg",
-  "imgChevronLeft1": "/assets/figma/193ec25659561241.svg",
   "imgIconCoolIcon1": "/assets/figma/10036040c0527427.svg",
   "imgIconAntDesignAreaChartOutlined": "/assets/figma/db34c64cae53e26e.svg",
   "imgIconArrowNext": "/assets/figma/19cbc0a90f780831.svg",
@@ -45,40 +43,19 @@ export const desktopAssets = {
   "imgAntDesignTwitterOutlined": "/assets/figma/9fd9786cad42baeb.svg",
   "imgHr": "/assets/figma/31f84b5df26d065f.svg"
 };
+
 export const mobileAssets = {
-  "imgProductSlide1": "/assets/figma/a656db982a620c57.jpg",
-  "imgMediaBgCover": "/assets/figma/1dfbf7c5db1ae445.jpg",
   "imgFilter": "/assets/figma/02658b52a89ed4ed.jpg",
-  "imgMediaBgCover1": "/assets/figma/145c41119170af47.jpg",
-  "imgFilter1": "/assets/figma/a7d857ece5e84794.jpg",
-  "imgMediaBgCover2": "/assets/figma/8d2be621314ffe5f.jpg",
   "imgFilter2": "/assets/figma/70cb8f143b16a320.jpg",
-  "imgMediaBgCover3": "/assets/figma/c14a75812bc94db4.jpg",
-  "imgFilter3": "/assets/figma/4b5549ab471626ca.jpg",
   "imgFixedHeight": "/assets/figma/3ea6f3a086ba600d.jpg",
   "imgFixedHeight1": "/assets/figma/cb36c15bbaff2151.jpg",
   "imgFixedHeight2": "/assets/figma/8fc75f2d07f3b074.jpg",
   "imgFixedHeight3": "/assets/figma/9af848f66fcd4754.jpg",
-  "imgPngCover2": "/assets/figma/bd74807a41c52fdb.png",
-  "imgAsianWomanManWithWinterClothes1": "/assets/figma/3ee537b269655f3e.png",
-  "imgChevronRight": "/assets/figma/123a83334515d2a3.svg",
-  "imgProductColors": "/assets/figma/52d6e48781a4a81a.svg",
-  "imgIconCoolIcon1": "/assets/figma/10036040c0527427.svg",
-  "imgIconAntDesignAreaChartOutlined": "/assets/figma/db34c64cae53e26e.svg",
-  "imgIconArrowNext": "/assets/figma/19cbc0a90f780831.svg",
-  "imgAntDesignFacebookFilled": "/assets/figma/d14687cef1046566.svg",
-  "imgAntDesignInstagramOutlined": "/assets/figma/456490239dda0300.svg",
-  "imgAntDesignTwitterOutlined": "/assets/figma/9fd9786cad42baeb.svg",
-  "imgHr": "/assets/figma/31f84b5df26d065f.svg",
   "imgFixedHeight4": "/assets/figma/4b02c16f333ba371.jpg",
-  "imgProductSlide2": "/assets/figma/52a6391d8f91e570.jpg",
-  "imgPngCover3": "/assets/figma/60a8e982b7f0dda8.png",
   "imgFixedHeight5": "/assets/figma/0684057d0396ee94.jpg",
   "imgFixedHeight6": "/assets/figma/05beb96614ac0c8e.jpg",
   "imgFixedHeight7": "/assets/figma/e5acfce9be48f163.jpg",
   "imgIcnSearchIcnXs": "/assets/figma/f45b85d21f9b6f0b.svg",
   "imgIcnShoppingCartIcnXs": "/assets/figma/f5e30537eaf2d068.svg",
-  "imgIcnMenuIcnXs": "/assets/figma/2228f2a416221cb2.svg",
-  "imgChevronLeft": "/assets/figma/0834fd06ac5c1b9b.svg",
-  "imgChevronLeft1": "/assets/figma/a240bab31834d4af.svg"
+  "imgIcnMenuIcnXs": "/assets/figma/2228f2a416221cb2.svg"
 };
