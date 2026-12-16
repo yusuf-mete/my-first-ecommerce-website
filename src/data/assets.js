@@ -41,7 +41,6 @@ export const desktopAssets = {
   "imgAntDesignFacebookFilled": "/assets/figma/d14687cef1046566.svg",
   "imgAntDesignInstagramOutlined": "/assets/figma/456490239dda0300.svg",
   "imgAntDesignTwitterOutlined": "/assets/figma/9fd9786cad42baeb.svg",
-  "imgHr": "/assets/figma/31f84b5df26d065f.svg"
 };
 
 export const mobileAssets = {
