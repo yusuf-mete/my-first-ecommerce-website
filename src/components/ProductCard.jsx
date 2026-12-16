@@ -1,15 +1,25 @@
 import { Link } from 'react-router-dom';
 import ResponsiveImage from './ResponsiveImage.jsx';
-import DesignIcon from './DesignIcon.jsx';
 import { desktopAssets as d } from '../data/assets.js';
 
-export default function ProductCard({ product }) {
+export default function ProductCard({
+  product,
+  compact = false,
+  list = false,
+}) {
   return (
-    <article className="flex w-full max-w-card flex-col bg-white md:w-56 lg:w-60">
+    <article
+      className={
+        list
+          ? 'flex w-full items-center bg-white'
+          : 'flex w-full max-w-card flex-col bg-white md:w-56 lg:w-60'
+      }
+    >
       <Link
         to={product.href}
-        aria-label={`View ${product.title}, look ${product.id.replace('design-', '')}`}
-        className="group block h-product overflow-hidden focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary"
+        aria-label={`View ${product.title}: ${product.alt}`}
+        className={`group block shrink-0 overflow-hidden focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary
+          ${list ? 'h-48 w-32 md:h-post md:w-56' : compact ? 'h-product md:h-post' : 'h-product'}`}
       >
         <ResponsiveImage
           src={product.image}
@@ -18,7 +28,9 @@ export default function ProductCard({ product }) {
           className="h-full w-full object-cover transition-transform duration-300 motion-reduce:transition-none group-hover:scale-105"
         />
       </Link>
-      <div className="flex flex-col items-center gap-2.5 px-6 pb-8 pt-6 text-center">
+      <div
+        className={`flex min-w-0 flex-col items-center gap-2.5 pb-8 pt-6 text-center ${list ? 'flex-1 px-4' : 'px-6'}`}
+      >
         <h3 className="text-base font-bold leading-6">
           <Link
             to={product.href}
@@ -40,7 +52,11 @@ export default function ProductCard({ product }) {
             {product.price.toFixed(2)}
           </span>
         </p>
-        <DesignIcon src={d.imgProductColors} />
+        <ResponsiveImage
+          src={product.colorsImage || d.imgProductColors}
+          mobileSrc={product.mobileColorsImage}
+          alt=""
+        />
       </div>
     </article>
   );

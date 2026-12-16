@@ -13,6 +13,6 @@ npm run dev
 
 `npm run build` üretim paketini, `npm run preview` yerel önizlemeyi oluşturur.
 
-Ana sayfa hazırdır. Diğer sayfalar proje görevleri ilerledikçe eklenecektir.
+Ana sayfa ve mağaza sayfası (`/shop`) hazırdır. Diğer sayfalar proje görevleri ilerledikçe eklenecektir.
 
 [Görev panosu](https://github.com/users/yusuf-mete/projects/1/views/1)

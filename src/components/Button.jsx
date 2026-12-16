@@ -10,12 +10,14 @@ export default function Button({
   to,
   variant = 'primary',
   large = false,
+  compact = false,
   className = '',
   children,
   type = 'button',
   ...props
 }) {
-  const classes = `inline-flex items-center justify-center rounded px-8 py-4
+  const classes = `inline-flex items-center justify-center rounded
+    ${compact ? 'px-6 py-3' : 'px-8 py-4'}
     font-bold transition-colors motion-reduce:transition-none
     focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2
     focus-visible:outline-primary ${large ? 'text-2xl leading-8' : 'text-sm leading-6'}
