@@ -1,15 +1,11 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import Button from '../components/Button.jsx';
+import BrandStrip from '../components/BrandStrip.jsx';
 import DesignIcon from '../components/DesignIcon.jsx';
 import ProductCard from '../components/ProductCard.jsx';
 import ResponsiveImage from '../components/ResponsiveImage.jsx';
-import {
-  shopBrands,
-  shopCategories,
-  shopIcons,
-  shopProducts,
-} from '../data/shop.js';
+import { shopCategories, shopIcons, shopProducts } from '../data/shop.js';
 
 export default function ShopPage() {
   const [view, setView] = useState('grid');
@@ -185,25 +181,7 @@ export default function ShopPage() {
         </nav>
       </section>
 
-      <section
-        aria-label="Featured brands"
-        className="bg-surface px-6 py-12 md:px-8"
-      >
-        <div className="mx-auto flex max-w-content flex-col items-center justify-center gap-16 md:flex-row md:flex-wrap md:gap-8">
-          {shopBrands.map((brand) => (
-            <div
-              key={brand.name}
-              className="flex w-full items-center justify-center md:w-36"
-            >
-              <ResponsiveImage
-                src={brand.image}
-                mobileSrc={brand.mobileImage}
-                alt={brand.name}
-              />
-            </div>
-          ))}
-        </div>
-      </section>
+      <BrandStrip />
     </>
   );
 }

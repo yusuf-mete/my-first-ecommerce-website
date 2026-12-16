@@ -2,6 +2,7 @@ import { Link, Route, Switch, useLocation } from 'react-router-dom';
 import { useEffect } from 'react';
 import HomePage from '../pages/HomePage.jsx';
 import ShopPage from '../pages/ShopPage.jsx';
+import ProductDetailPage from '../pages/ProductDetailPage.jsx';
 
 export default function PageContent() {
   const { pathname } = useLocation();
@@ -13,6 +14,11 @@ export default function PageContent() {
       <Switch>
         <Route exact path="/" component={HomePage} />
         <Route exact path="/shop" component={ShopPage} />
+        <Route
+          exact
+          path="/shop/:gender/:categoryName/:categoryId/:productNameSlug/:productId"
+          component={ProductDetailPage}
+        />
         <Route>
           <section className="mx-auto flex min-h-96 max-w-content flex-col items-start justify-center gap-5 px-6 py-20">
             <h1 className="text-4xl font-bold">Coming soon</h1>

@@ -6,6 +6,8 @@ export default function ProductCard({
   product,
   compact = false,
   list = false,
+  showColors = true,
+  align = 'center',
 }) {
   return (
     <article
@@ -29,7 +31,9 @@ export default function ProductCard({
         />
       </Link>
       <div
-        className={`flex min-w-0 flex-col items-center gap-2.5 pb-8 pt-6 text-center ${list ? 'flex-1 px-4' : 'px-6'}`}
+        className={`flex min-w-0 flex-col gap-2.5 pb-8 pt-6
+          ${align === 'left' ? 'items-start text-left' : 'items-center text-center'}
+          ${list ? 'flex-1 px-4' : 'px-6'}`}
       >
         <h3 className="text-base font-bold leading-6">
           <Link
@@ -52,11 +56,13 @@ export default function ProductCard({
             {product.price.toFixed(2)}
           </span>
         </p>
-        <ResponsiveImage
-          src={product.colorsImage || d.imgProductColors}
-          mobileSrc={product.mobileColorsImage}
-          alt=""
-        />
+        {showColors && (
+          <ResponsiveImage
+            src={product.colorsImage || d.imgProductColors}
+            mobileSrc={product.mobileColorsImage}
+            alt=""
+          />
+        )}
       </div>
     </article>
   );

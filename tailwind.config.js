@@ -23,6 +23,7 @@ export default {
         product: '27rem',
         post: '19rem',
         campaign: '42rem',
+        gallery: '28rem',
       },
       flex: { 2: '2 1 0%' },
       boxShadow: { card: '0 2px 4px #0000001a' },
